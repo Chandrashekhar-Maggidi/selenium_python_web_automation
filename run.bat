@@ -1,0 +1,15 @@
+pytest -s -v -m fullregression --html=./Reports/report.html testcases/ --browser edge
+rem pytest -s -v -m fullregression --html=./Reports/report.html testcases/ --browser chrome
+rem pytest -s -v -m fullregression --html=./Reports/report.html testcases/ --browser firefox
+rem pytest -s -v -m smoke --html=./Reports/report.html testcases/ --browser edge
+rem pytest -s -v -m smoke --html=./Reports/report.html testcases/ --browser chrome
+rem pytest -s -v -m smoke --html=./Reports/report.html testcases/ --browser firefox
+rem pytest -s -v -m sanity --html=./Reports/report.html testcases/ --browser edge
+rem pytest -s -v -m sanity --html=./Reports/report.html testcases/ --browser chrome
+rem pytest -s -v -m sanity --html=./Reports/report.html testcases/ --browser firefox
+rem pytest -s -v -m sanity and smoke --html=./Reports/report.html testcases/ --browser edge
+rem pytest -s -v -m sanity and smoke --html=./Reports/report.html testcases/ --browser chrome
+rem pytest -s -v -m sanity and smoke --html=./Reports/report.html testcases/ --browser firefox
+rem pytest -s -v -m sanity and fullregression --html=./Reports/report.html testcases/ --browser edge
+rem pytest -s -v -m sanity and fullregression --html=./Reports/report.html testcases/ --browser chrome
+rem pytest -s -v -m sanity and fullregression --html=./Reports/report.html testcases/ --browser firefox
